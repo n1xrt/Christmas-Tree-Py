@@ -1,10 +1,12 @@
 # Christmas-Tree-Py
 I found this script in some video, there were no sources, I just copied it from the video and made it work without X and pygame.
 
-please install:
+## please install:
+
 ```pip install numpy```
 
-if you use termux:
+## if you use termux:
+
 ```pkg install -y python-numpy```
 
 Happy Christmas 🎁 ⛄ 
