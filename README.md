@@ -9,7 +9,8 @@ I found this script in some video, there were no sources, I just copied it from 
 
 ```pkg install -y python-numpy```
 
-Happy Christmas 🎁 ⛄ 
+# Happy Christmas 🎁 ⛄
+ 
 and edit the file, I'm not greedy))
 
 
